@@ -1,0 +1,197 @@
+{
+  "products": [
+    {
+      "id": "cam-v4",
+      "stepId": "cameras",
+      "name": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made.",
+      "learnMoreUrl": "#",
+      "img": "/images/wyze-cam-v4-white.webp",
+      "badge": "Save 22%",
+      "variants": [
+        { "id": "white", "label": "White", "img": "/images/wyze-cam-v4-white.webp" },
+        { "id": "grey", "label": "Grey", "img": "/images/wyze-cam-v4-grey.webp" },
+        { "id": "black", "label": "Black", "img": "/images/wyze-cam-v4-black.webp" }
+      ],
+      "defaultVariant": "white",
+      "compareAtPrice": 35.98,
+      "price": 27.98
+    },
+    {
+      "id": "cam-pan-v3",
+      "stepId": "cameras",
+      "name": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt security camera.",
+      "learnMoreUrl": "#",
+      "img": "/images/Wyze-Cam-Pan-v3-white.png",
+      "badge": "Save 12%",
+      "variants": [
+        { "id": "white", "label": "White", "img": "/images/Wyze-Cam-Pan-v3-white.png" },
+        { "id": "black", "label": "Black", "img": "/images/Wyze-Cam-Pan-v3-black.webp" }
+      ],
+      "defaultVariant": "white",
+      "compareAtPrice": 39.98,
+      "price": 34.98
+    },
+    {
+      "id": "cam-floodlight-v2",
+      "stepId": "cameras",
+      "name": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
+      "learnMoreUrl": "#",
+      "img": "/images/wyze-cam-floodlight-v2-white.png",
+      "badge": "Save 22%",
+      "variants": [
+        { "id": "white", "label": "White", "img": "/images/wyze-cam-floodlight-v2-white.png" },
+        { "id": "black", "label": "Black", "img": "/images/wyze-cam-floodlight-v2-black.webp" }
+      ],
+      "defaultVariant": "white",
+      "compareAtPrice": 89.98,
+      "price": 69.98
+    },
+    {
+      "id": "cam-doorbell",
+      "stepId": "cameras",
+      "name": "Wyze Duo Cam Doorbell",
+      "description": "Two cameras. Two views. Double the porch protection.",
+      "learnMoreUrl": "#",
+      "img": "/images/Wyze Duo Cam Doorbell.png",
+      "badge": null,
+      "variants": [],
+      "compareAtPrice": null,
+      "price": 69.98
+    },
+    {
+      "id": "cam-battery-pro",
+      "stepId": "cameras",
+      "name": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+      "learnMoreUrl": "#",
+      "img": "/images/wyze-battery-cam-pro-white.webp",
+      "badge": null,
+      "variants": [
+        { "id": "white", "label": "White", "img": "/images/wyze-battery-cam-pro-white.webp" },
+        { "id": "black", "label": "Black", "img": "/images/wyze-battery-cam-pro-black.webp" }
+      ],
+      "defaultVariant": "white",
+      "compareAtPrice": null,
+      "price": 89.98
+    },
+    {
+      "id": "plan-plus",
+      "stepId": "plan",
+      "name": "Cam Plus",
+      "namePrefix": "Wyze",
+      "description": "Essential motion and sound alerts for a single camera.",
+      "learnMoreUrl": "#",
+      "img": "/images/plan-img.svg",
+      "badge": null,
+      "variants": [],
+      "compareAtPrice": null,
+      "price": 2.99,
+      "unit": "/mo"
+    },
+    {
+      "id": "plan-unlimited",
+      "stepId": "plan",
+      "name": "Cam Unlimited",
+      "namePrefix": "Wyze",
+      "description": "Cloud storage and smart alerts for every camera on your account, not just one.",
+      "learnMoreUrl": "#",
+      "img": "/images/plan-img.svg",
+      "badge": null,
+      "variants": [],
+      "compareAtPrice": 12.99,
+      "price": 9.99,
+      "unit": "/mo"
+    },
+    {
+      "id": "plan-unlimited-pro",
+      "stepId": "plan",
+      "name": "Cam Unlimited Pro",
+      "namePrefix": "Wyze",
+      "description": "Everything in Cam Unlimited, and more",
+      "learnMoreUrl": null,
+      "img": "/images/plan-img.svg",
+      "badge": null,
+      "variants": [],
+      "compareAtPrice": null,
+      "price": 19.99,
+      "unit": "/mo"
+    },
+    {
+      "id": "sensor-motion",
+      "stepId": "sensors",
+      "name": "Wyze Sense Motion Sensor",
+      "description": "Detects movement up to 30 feet away and triggers instant alerts.",
+      "learnMoreUrl": "#",
+      "img": "/images/wyze-sense-motion-sensor.webp",
+      "badge": null,
+      "variants": [],
+      "compareAtPrice": null,
+      "price": 29.99
+    },
+    {
+      "id": "sensor-hub",
+      "stepId": "sensors",
+      "name": "Wyze Sense Hub (Required)",
+      "description": "Connects your sensors and adds a built-in siren and keypad.",
+      "learnMoreUrl": "#",
+      "img": "/images/wyze-sense-hub.webp",
+      "badge": null,
+      "variants": [],
+      "isRequired": true,
+      "compareAtPrice": 29.92,
+      "price": 0,
+      "priceLabel": "FREE"
+    },
+    {
+      "id": "sensor-entry",
+      "stepId": "sensors",
+      "name": "Wyze Sense Entry Sensor",
+      "description": "Know the instant a door or window opens.",
+      "learnMoreUrl": "#",
+      "img": "/images/wyze-sense-entry-sensor.webp",
+      "badge": "Save 15%",
+      "variants": [],
+      "compareAtPrice": 19.98,
+      "price": 16.98
+    },
+    {
+      "id": "accessory-microsd",
+      "stepId": "protection",
+      "name": "Wyze MicroSD Card (256GB)",
+      "description": "Store up to 3 months of local, subscription-free video history.",
+      "learnMoreUrl": "#",
+      "img": "/images/wyze-sd-card.png",
+      "badge": null,
+      "variants": [],
+      "compareAtPrice": null,
+      "price": 20.98
+    },
+    {
+      "id": "accessory-solar",
+      "stepId": "protection",
+      "name": "Wyze Solar Panel",
+      "description": "Keep compatible battery cameras charged continuously in the sun.",
+      "learnMoreUrl": "#",
+      "img": "/images/wyze-battery-cam-solar-panel.webp",
+      "badge": null,
+      "variants": [],
+      "compareAtPrice": null,
+      "price": 35.98
+    },
+    {
+      "id": "accessory-mount",
+      "stepId": "protection",
+      "name": "Wyze Adjustable Mount",
+      "description": "Weatherproof mounting bracket for flexible camera placement.",
+      "learnMoreUrl": "#",
+      "img": "/images/wyze-window-mount.webp",
+      "badge": null,
+      "variants": [],
+      "compareAtPrice": null,
+      "price": 12.99
+    }
+  ]
+}
